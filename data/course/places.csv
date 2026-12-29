@@ -1,0 +1,37 @@
+kind,no,name,name_en,s_apex_m,s_start_m,s_end_m
+corner,T1,渡辺橋,Watanabebashi,365,295,478
+corner,T2,肥後橋,Higobashi,556,521,604
+corner,T3,江戸堀,Edobori,706,668,733
+corner,T4,湊町,Minatomachi,3265.9,3188.9,3308.9
+corner,T5,難波,Namba,4008.8,3958.8,4064.8
+corner,T6,敷津,Shikitsu,4475.8,4432.8,4521.8
+corner,T7,今宮戎,Imamiya-Ebisu,4792.8,4682.8,4864.8
+corner,T8,恵美須,Ebisu,5413.8,5350.8,5507.8
+corner,T9,東船場,Higashi-Semba,8323.7,8275.7,8366.7
+corner,T10,本町橋,Honmachibashi,8486.7,8445.7,8554.7
+corner,T11,北浜,Kitahama,9603.6,9535.6,9680.6
+corner,T12,鉾流橋,Hokonagashibashi,10083.6,10056.6,10166.6
+zone,,堂島川メインストレート,Dojima River Straight,,10181.6,295
+zone,,中之島,Nakanoshima,,295,789
+zone,,四ツ橋ストレート,Yotsubashi Straight,,789,1728.9
+zone,,西船場ジャンクション,Nishi-Semba Junction,,1728.9,2088.9
+zone,,心斎橋ストレート,Shinsaibashi Straight,,2088.9,3128.9
+zone,,湊町・道頓堀川,Minatomachi / Dotonbori,,3128.9,3508.9
+zone,,難波,Namba,,3508.9,4127.8
+zone,,敷津の坂,Shikitsu Climb,,4127.8,4687.8
+zone,,今宮戎(南海線越え),Imamiya-Ebisu Crest,,4687.8,5225.8
+zone,,恵美須ジャンクション,Ebisu Junction,,5225.8,5559.8
+zone,,日本橋ストレート,Nipponbashi Straight,,5559.8,6830.7
+zone,,高津,Kozu,,6830.7,7250.7
+zone,,東横堀川ストレート,Higashi-Yokobori Straight,,7250.7,8250.7
+zone,,東船場ジャンクション,Higashi-Semba Junction,,8250.7,8600.7
+zone,,高麗橋,Koraibashi,,8600.7,9350.6
+zone,,北浜・天神橋,Kitahama / Tenjimbashi,,9350.6,9681.6
+zone,,中之島公園,Nakanoshima Park,,9681.6,10181.6
+overpass,,13号東大阪線 西行き(東船場JCT),,,8360.7,8380.7
+overpass,,13号東大阪線 東行き(東船場JCT),,,8380.7,8412.7
+overpass,,16号大阪港線 西行き(西船場JCT),,,1790.9,1802.9
+overpass,,16号大阪港線 東行き(西船場JCT),,,1823.9,1838.9
+overpass,,15号堺線(湊町),,,3448.9,3480.9
+overpass,,湊町の渡り線,,,3474.9,3494.9
+overpass,,高津入口ランプ,,,6724.7,6736.7

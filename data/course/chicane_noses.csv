@@ -1,0 +1,8 @@
+chicane,chicane_en,side,s_m,wall_offset_m,gap_m,kerb_start_s_m,kerb_end_s_m,kerb_width_m
+信濃橋シケイン,Shinanobashi Chicane,left,2064.5,-1.802,8.472,2058,2071,0.85
+信濃橋シケイン,Shinanobashi Chicane,right,2088,-0.398,8.502,2081.5,2094.5,0.85
+信濃橋シケイン,Shinanobashi Chicane,left,2111,0.347,8.538,2104.5,2117.5,0.85
+信濃橋シケイン,Shinanobashi Chicane,right,2135,1.952,8.472,2128.5,2141.5,0.85
+道頓堀シケイン,Dotonbori Chicane,right,7272,1.154,8.02,7265.5,7278.5,0.85
+道頓堀シケイン,Dotonbori Chicane,left,7291.5,-0.102,8.302,7285,7298,0.85
+道頓堀シケイン,Dotonbori Chicane,right,7311,1.104,8.065,7304.5,7317.5,0.85

@@ -1,0 +1,46 @@
+OSAKA GRAND PRIX map data (this "data" folder)
+Contains information from OpenStreetMap, © OpenStreetMap contributors.
+
+License: Open Database License (ODbL) v1.0
+SPDX-License-Identifier: ODbL-1.0
+
+Full text of the license (official):
+  https://opendatacommons.org/licenses/odbl/1-0/
+Plain text version (official):
+  https://opendatacommons.org/licenses/odbl/odbl-10.txt
+OpenStreetMap copyright and license:
+  https://www.openstreetmap.org/copyright
+
+This license applies to every file in this "data" folder. It does not apply to
+the game itself, or to the texts and pictures outside this folder.
+
+If you publish this data, or a database made from it, keep this notice, credit
+OpenStreetMap contributors and the other sources listed in README.md, and
+offer your version under the same license.
+
+Some files also contain processed data from MLIT Project PLATEAU and from the
+Geospatial Information Authority of Japan (GSI). The request to credit these
+two sources, and to say that their data was processed, comes from their own
+terms of use, not from the ODbL. README.md shows which files use them:
+  PLATEAU  https://www.mlit.go.jp/plateau/site-policy/
+  GSI      https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html
+
+----------------------------------------------------------------------------
+
+OSAKA GRAND PRIX の地図データ(この data フォルダー)
+OpenStreetMap の情報を含みます。© OpenStreetMap contributors
+
+許諾: Open Database License (ODbL) v1.0
+許諾の全文(公式。英語): https://opendatacommons.org/licenses/odbl/1-0/
+
+この許諾は、この data フォルダーの中の全部のファイルに当てはまります。
+ゲーム本体と、このフォルダーの外の文章・画像には当てはまりません。
+
+このデータや、このデータから作ったデータベースを公開する時は、この表示を残し、
+OpenStreetMap の協力者と、README.md に書いたほかの出典を示し、
+同じ許諾で使えるようにしてください。
+
+一部のファイルには、国土交通省 PLATEAU と国土地理院のデータを加工した物が
+入っています。この2つの出典と、加工した事を示すのは、ODbL ではなく、
+それぞれの利用の条件(上の2つの頁)による求めです。どのファイルに入っているかは
+README.md の「出典」の欄にあります。
