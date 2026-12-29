@@ -6,11 +6,11 @@
 
 ## ダウンロード
 
-**[ゲームをダウンロードする(zip、約 1.9 GB)](../../releases/latest/download/OsakaGrandPrix_v1.1.zip)**
+**[ゲームをダウンロードする(zip、約 1.9 GB)](../../releases/latest/download/OsakaGrandPrix_v1.1.1.zip)**
 
-1. 上のリンクから `OsakaGrandPrix_v1.1.zip` を保存します。[Releases の頁](../../releases/latest)の「Assets」からも選べます
+1. 上のリンクから `OsakaGrandPrix_v1.1.1.zip` を保存します。[Releases の頁](../../releases/latest)の「Assets」からも選べます
 2. zip を右クリックして「すべて展開」を選びます。展開すると約 3.8 GB になります。空きは、zip と合わせて 6 GB ほど要ります
-3. できたフォルダーを開き、中の「OSAKA GRAND PRIX v1.1」も開いて、`OsakaGP.exe` をダブルクリックします。「OsakaGP」とだけ出ている時は、種類が「アプリケーション」の物です
+3. できたフォルダーを開き、中の「OSAKA GRAND PRIX v1.1.1」も開いて、`OsakaGP.exe` をダブルクリックします。「OsakaGP」とだけ出ている時は、種類が「アプリケーション」の物です
 
 - **この頁の上にある緑の「Code」や、「Source code」からは、ゲームは落ちてきません。** 入っているのは、説明の文と画像、地図のデータだけです。`data` フォルダーは、地図のデータを使いたい人のための物で、遊ぶのには要りません
 - zip の中から直接開かず、必ず先に展開してください。インストールは要りません
@@ -162,7 +162,7 @@
 
 OSAKA GRAND PRIX is a free single-player racing game for Windows, set on a 10.3 km loop based on an elevated expressway in central Osaka.
 
-- **Download:** [OsakaGrandPrix_v1.1.zip](../../releases/latest/download/OsakaGrandPrix_v1.1.zip) (about 1.9 GB). Extract it first, open the folder `OSAKA GRAND PRIX v1.1`, and run `OsakaGP.exe`. The green "Code" button gives you only this page, its images and the map data (the `data` folder, not needed to play), not the game.
+- **Download:** [OsakaGrandPrix_v1.1.1.zip](../../releases/latest/download/OsakaGrandPrix_v1.1.1.zip) (about 1.9 GB). Extract it first, open the folder `OSAKA GRAND PRIX v1.1.1`, and run `OsakaGP.exe`. The green "Code" button gives you only this page, its images and the map data (the `data` folder, not needed to play), not the game.
 - **Windows warning:** the game is unsigned. If a blue warning appears, choose "More info", then "Run anyway". It may not open on Windows 11 PCs with Smart App Control turned on.
 - **Controls:** an XInput (Xbox-style) gamepad is recommended. Push the right stick forward to accelerate and pull it back to brake. RT / LT pedals can be chosen in the settings.
 - **Language:** menus are in Japanese only. Radio messages are in English, with Japanese subtitles by default (English subtitles can be chosen in the settings).
